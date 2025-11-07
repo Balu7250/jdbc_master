@@ -30,7 +30,7 @@ public class MySqlJdbcExample {
 
 //            statement.executeUpdate("INSERT INTO employees VALUES (1, 'Suresh', 36000)");
 //            statement.executeUpdate("INSERT INTO employees VALUES (2, 'Sundhar', 25000)");
-//            statement.executeUpdate("INSERT INTO employees VALUES (3, 'Mahendra', 430000)");
+            statement.executeUpdate("INSERT INTO employees VALUES (10, 'MahendraXuv', 430000)");
 
             // 6. Fetch and display data
             ResultSet rs = statement.executeQuery("SELECT * FROM employees");
