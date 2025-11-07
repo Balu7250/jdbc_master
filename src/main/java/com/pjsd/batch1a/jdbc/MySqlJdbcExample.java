@@ -1,5 +1,6 @@
 package com.pjsd.batch1a.jdbc;
 
+
 import java.sql.*;
 
 public class MySqlJdbcExample {
@@ -27,9 +28,9 @@ public class MySqlJdbcExample {
             statement.execute(createTable);
 
 
-            statement.executeUpdate("INSERT INTO employees VALUES (1, 'Suresh', 36000)");
-            statement.executeUpdate("INSERT INTO employees VALUES (2, 'Sundhar', 25000)");
-            statement.executeUpdate("INSERT INTO employees VALUES (3, 'Mahendra', 430000)");
+//            statement.executeUpdate("INSERT INTO employees VALUES (1, 'Suresh', 36000)");
+//            statement.executeUpdate("INSERT INTO employees VALUES (2, 'Sundhar', 25000)");
+//            statement.executeUpdate("INSERT INTO employees VALUES (3, 'Mahendra', 430000)");
 
             // 6. Fetch and display data
             ResultSet rs = statement.executeQuery("SELECT * FROM employees");
